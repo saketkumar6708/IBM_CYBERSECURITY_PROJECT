@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Profile — PhishGuard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="css/styles.css" rel="stylesheet" />
+</head>
+<body>
+
+<nav class="navbar navbar-dark navbar-cyber sticky-top">
+  <div class="container-fluid px-4">
+    <a class="navbar-brand fs-5" href="dashboard.html"><span class="brand-gradient">PhishGuard</span></a>
+    <button id="logoutBtn" class="btn btn-sm btn-outline-danger">Logout</button>
+  </div>
+</nav>
+<div class="container-fluid">
+  <div class="row">
+    
+    <aside class="col-md-3 col-lg-2 sidebar p-3">
+      <div class="small text-uppercase text-muted-cyber mb-2 px-2">Security Console</div>
+      <nav class="nav flex-column"><a class="nav-link " href="dashboard.html">Dashboard</a><a class="nav-link " href="analyze.html">Analyze Email</a><a class="nav-link " href="history.html">Analysis History</a><a class="nav-link active" href="profile.html">User Profile</a></nav>
+    </aside>
+    
+    <main class="col-md-9 col-lg-10 p-4">
+      <h2 class="fw-bold mb-4">User Profile &amp; Account Settings</h2>
+      <div class="row">
+        <div class="col-lg-6">
+          <div class="cyber-card">
+            <p class="small text-muted-cyber">Member since: <strong id="profileJoined">—</strong></p>
+            <form id="profileForm">
+              <div class="mb-3">
+                <label class="form-label">Full Name</label>
+                <input type="text" id="profileName" class="form-control" required minlength="2" />
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Email Address</label>
+                <input type="email" id="profileEmail" class="form-control" disabled />
+              </div>
+              <hr class="border-secondary" />
+              <h6 class="mb-3">Change Password (Optional)</h6>
+              <div class="mb-3">
+                <label class="form-label">Current Password</label>
+                <input type="password" id="currentPassword" class="form-control" />
+              </div>
+              <div class="mb-3">
+                <label class="form-label">New Password (min 8 chars)</label>
+                <input type="password" id="newPassword" class="form-control" minlength="8" />
+              </div>
+              <button type="submit" class="btn btn-cyber">Save Changes</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+<script src="js/api.js"></script>
+<script src="js/profile.js"></script>
+</body>
+</html>

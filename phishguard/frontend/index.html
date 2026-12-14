@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Intelligent Phishing Email Detector — PhishGuard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="css/styles.css" rel="stylesheet" />
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark navbar-cyber sticky-top">
+  <div class="container px-4">
+    <a class="navbar-brand fs-4" href="index.html"><span class="brand-gradient">PhishGuard</span></a>
+    <div class="d-flex gap-2">
+      <a href="login.html" class="btn btn-sm btn-outline-light">Login</a>
+      <a href="register.html" class="btn btn-sm btn-cyber">Get Started</a>
+    </div>
+  </div>
+</nav>
+
+<header class="container py-5">
+  <div class="row align-items-center g-4 py-3">
+    <div class="col-lg-7">
+      <span class="badge badge-suspicious mb-3 px-3 py-2">AI + NLP + Rule-Based Threat Detection</span>
+      <h1 class="display-4 fw-bold mb-3">Stop Phishing Before It Reaches Your Inbox</h1>
+      <p class="lead text-muted-cyber mb-4">
+        PhishGuard combines a trained TF-IDF &amp; Logistic Regression NLP model with deterministic security rule checks to classify emails as <strong>Safe</strong>, <strong>Suspicious</strong>, or <strong>Phishing</strong> and generate actionable threat reports.
+      </p>
+      <div class="d-flex flex-wrap gap-3">
+        <a href="register.html" class="btn btn-cyber btn-lg">Get Started</a>
+        <a href="login.html" class="btn btn-outline-light btn-lg">Sign In</a>
+      </div>
+    </div>
+    <div class="col-lg-5">
+      <div class="cyber-card">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <span class="fw-semibold">Live Threat Telemetry Sample</span>
+          <span class="badge badge-phishing">Phishing — 88/100</span>
+        </div>
+        <p class="small text-muted-cyber mb-2"><strong>Subject:</strong> URGENT: Account suspended — verify now</p>
+        <ul class="small text-warning mb-0">
+          <li>High-urgency language &amp; credential request</li>
+          <li>Suspicious domain &amp; IP-based link detected</li>
+          <li>Recommended: Block sender &amp; rotate password</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="container py-5">
+  <h2 class="fw-bold mb-4">Core Capabilities</h2>
+  <div class="row g-4">
+    <div class="col-md-4"><div class="cyber-card h-100"><h5>NLP &amp; ML Classification</h5><p class="text-muted-cyber small mb-0">Preprocesses email text with NLTK and scores phishing likelihood using TF-IDF features and Scikit-learn.</p></div></div>
+    <div class="col-md-4"><div class="cyber-card h-100"><h5>Heuristic Rule Engine</h5><p class="text-muted-cyber small mb-0">Flags urgent threats, credential requests, risky URLs, domain mismatches, dangerous attachments, and unusual formatting.</p></div></div>
+    <div class="col-md-4"><div class="cyber-card h-100"><h5>Audit History &amp; Analytics</h5><p class="text-muted-cyber small mb-0">Stores analysis reports in MySQL with interactive Chart.js visualizations, search, filtering, and response guidance.</p></div></div>
+  </div>
+</section>
+
+<section class="container py-4">
+  <div class="cyber-card">
+    <h3 class="fw-bold mb-3">How PhishGuard Works</h3>
+    <div class="row g-3 text-muted-cyber small">
+      <div class="col-md-3"><strong>1. Submit Email:</strong> Paste raw fields or upload an <code>.eml</code> file safely.</div>
+      <div class="col-md-3"><strong>2. Clean &amp; Vectorize:</strong> Strip HTML/noise, lemmatize tokens, and extract TF-IDF features.</div>
+      <div class="col-md-3"><strong>3. Score &amp; Classify:</strong> Blend ML probability with security rule checks into a 0–100 risk score.</div>
+      <div class="col-md-3"><strong>4. Take Action:</strong> Review indicators, flagged URLs, and remediation steps.</div>
+    </div>
+  </div>
+</section>
+
+<section class="container py-5">
+  <div class="cyber-card">
+    <h3 class="fw-bold mb-2">Security Awareness</h3>
+    <p class="text-muted-cyber small mb-0">
+      Attackers frequently impersonate trusted brands, executives, or IT support using urgency and lookalike domains. Always verify unexpected requests out-of-band, avoid clicking shortened or IP-based links, and protect accounts with Multi-Factor Authentication (MFA).
+    </p>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
